@@ -1,0 +1,6 @@
+Ahora supongamos que tenés un archivo de código en tu computadora (un index.html, por ejemplo) y querés subirlo.
+1. En la página principal de tu repositorio, hacé clic en el botón Add file y elegí Upload files (Subir archivos).
+2. Arrastrá un archivo cualquiera desde tu computadora (puede ser un .html, un .txt o una imagen) al recuadro.
+3. En la parte inferior, donde dice Commit changes, escribí el mensaje: Agregar archivo inicial de la estructura.
+4. Hacé clic en Commit changes.
+
